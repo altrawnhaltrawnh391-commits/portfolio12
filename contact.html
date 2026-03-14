@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="تواصل مع Loving Homes للخدمات البيطرية وحجوزات الكلاب والمساعدة العامة. يقع فندقنا في طوكيو، اليابان.">
+    <title>التواصل | Loving Homes</title>
+    <link rel="stylesheet" href="main.css">
+    <style>
+        .map-container {
+            max-width: 800px;
+            margin: 40px auto;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid var(--card-border);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">التخطي إلى المحتوى الرئيسي</a>
+    
+    <header class="navbar" role="banner">
+        <a href="index.html" class="logo" aria-label="الرئيسية - Loving Homes">
+            <span class="logo-icon" aria-hidden="true">🐶</span>
+            Loving Homes
+        </a>
+        <nav role="navigation" aria-label="القائمة الرئيسية">
+            <a href="index.html">الرئيسية</a>
+            <a href="packages.html">الحزم</a>
+            <a href="services.html">الخدمات والمرافق</a>
+            <a href="gallery.html">المعرض</a>
+            <a href="booking.html">الحجز</a>
+            <a href="contact.html" class="active" aria-current="page">التواصل</a>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="contact-area mt-5" aria-labelledby="contact-heading">
+            <h1 id="contact-heading" class="section-title">تواصل معنا</h1>
+            
+            <div style="text-align: center; margin-bottom: 20px; font-size: 1.2rem; color: var(--text-muted);">
+                <p>نحن هنا لتزويد العملاء المحتملين بمعلومات حول الشركة، الخدمات، والمنتجات.</p>
+            </div>
+
+            <!-- معلومات الاتصال والموقع في اليابان -->
+            <div style="text-align: center; margin-bottom: 40px; font-size: 1.1rem; color: var(--text-main); background: var(--card-bg); padding: 25px; border-radius: 15px; max-width: 600px; margin: 0 auto; border: 1px solid var(--primary);">
+                <p style="margin-bottom: 15px;">📍 <strong>الموقع:</strong> تشيودا، طوكيو، اليابان (بالقرب من القصر الإمبراطوري)</p>
+                <p>📞 <strong>هاتف:</strong> +81 90-0000-0000</p>
+                <p>📧 <strong>بريد:</strong> lovinghomes@japan.com</p>
+            </div>
+
+            <!-- خريطة الموقع في اليابان -->
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12963.385501865243!2d139.7528!3d35.6852!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188c0c0b13f54d%3A0xb630953beee48188!2sChiyoda%20City%2C%20Tokyo%2C%20Japan!5e0!3m2!1sen!2s!4v1710000000000!5m2!1sen!2s" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="موقع فندق Loving Homes في طوكيو، اليابان"></iframe>
+            </div>
+
+            <form id="contactForm" aria-labelledby="form-heading" style="margin-top: 40px;">
+                <h3 id="form-heading" style="text-align:center; color: var(--primary);">المساعدة العامة والمشورة بشأن الحزم</h3>
+                
+                <label for="name">الاسم</label>
+                <input id="name" type="text" placeholder="أدخل اسمك الكريم" required aria-required="true">
+                
+                <label for="email">البريد الإلكتروني</label>
+                <input id="email" type="email" placeholder="أدخل بريدك الإلكتروني" required aria-required="true">
+                
+                <label for="inquiryType">نوع الاستفسار</label>
+                <select id="inquiryType" required aria-required="true">
+                    <option value="" disabled selected>اختر موضوع الاستفسار...</option>
+                    <option value="معلومات عن الشركة">معلومات عن الشركة</option>
+                    <option value="المساعدة العامة والمشورة">المساعدة العامة والمشورة بشأن الحزم</option>
+                    <option value="حزم مخصصة لإقامات طويلة">ترتيب حزم مخصصة لإقامات طويلة</option>
+                    <option value="متطلبات إضافية">كلاب ذات متطلبات إضافية</option>
+                    <option value="أخرى">استفسارات أخرى</option>
+                </select>
+                
+                <label for="message">الرسالة</label>
+                <textarea id="message" placeholder="اكتب استفسارك أو طلبك هنا..." required aria-required="true"></textarea>
+                
+                <button type="submit" aria-label="إرسال رسالة التواصل">إرسال الرسالة</button>
+            </form>
+            
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <p>© 2026 Loving Homes. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script src="app.js" defer></script>
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('تم إرسال رسالتك بنجاح! سيتواصل معك فريقنا في طوكيو قريباً.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

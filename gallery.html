@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="معرض صور فندق Loving Homes للكلاب">
+    <title>المعرض | Loving Homes</title>
+    <link rel="stylesheet" href="main.css">
+    <style>
+        .gallery-page {
+            padding: 80px 5%;
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .gallery-item {
+            overflow: hidden;
+            border-radius: 15px;
+            position: relative;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            aspect-ratio: 4 / 3;
+            background: var(--card-bg);
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">التخطي إلى المحتوى الرئيسي</a>
+    
+    <header class="navbar" role="banner">
+        <a href="index.html" class="logo" aria-label="الرئيسية - Loving Homes">
+            <span class="logo-icon" aria-hidden="true">🐶</span>
+            Loving Homes
+        </a>
+        <nav role="navigation" aria-label="القائمة الرئيسية">
+            <a href="index.html">الرئيسية</a>
+            <a href="packages.html">الحزم</a>
+            <a href="services.html">الخدمات والمرافق</a>
+            <a href="gallery.html" class="active" aria-current="page">المعرض</a>
+            <a href="booking.html">الحجز</a>
+            <a href="contact.html">التواصل</a>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="gallery-page mt-5" aria-labelledby="gallery-heading">
+            <h1 id="gallery-heading" class="section-title">معرض الصور</h1>
+            <p style="text-align:center; color:var(--text-muted); margin-bottom: 40px;">نظرة على مرافقنا السعيدة والكلاب المستمتعة بوقتها</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://png.pngtree.com/thumb_back/fh260/background/20240715/pngtree-a-shiba-inu-dog-wearing-sunglasses-image_16013411.jpg" alt="كلب سعيد يلعب في ساحة العشب الخاصة">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.p6laC5WO-cUus147KkaiiwHaEJ?pid=Api&h=220&P=0" alt="كلب يستريح بعد التمشية">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.uMR37rKFIPBq6ETM8c3TEwHaEJ?pid=Api&h=220&P=0" alt="مجموعة كلاب في مراعي خارجية آمنة">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://png.pngtree.com/thumb_back/fh260/background/20240613/pngtree-corgi-dog-jumping-outdoors-in-apple-orchard-image_15749527.jpg" alt="كلب يحصل على جلسة تنظيف وحلاقة">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.UzJg48JekgGywKR-zbjflQHaEJ?pid=Api&h=220&P=0" alt="كلب يستمتع بالركض السريع في الطبيعة">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.MUVprZXF7pf3SqNNU_HyMwAAAA?pid=Api&h=220&P=0" alt="كلب مسترخي على سرير دافئ">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <p>© 2026 Loving Homes. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script src="app.js" defer></script>
+</body>
+</html>
